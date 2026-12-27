@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio personal de desarrollador fullstack."
+    />
+    <title>Mi Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+
+  <body>
+    <!-- El header mantiene la navegación visible al entrar al portfolio. -->
+    <header class="siteHeader">
+      <div class="headerContainer">
+        <a class="brand" href="#inicio" aria-label="Ir al inicio">
+          &lt;MiPortfolio /&gt;
+        </a>
+
+        <!-- Este botón solo se muestra en pantallas pequeñas. -->
+        <button
+          class="menuButton"
+          id="menuButton"
+          type="button"
+          aria-label="Abrir menú"
+          aria-controls="navigationMenu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="navigation" id="navigationMenu" aria-label="Navegación principal">
+          <a href="#inicio">Inicio</a>
+          <a href="#sobre-mi">Sobre mí</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- La portada concentra el mensaje principal y el espacio para la foto. -->
+    <main>
+      <section class="hero" id="inicio">
+        <div class="heroContainer">
+          <div class="heroContent">
+            <p class="eyebrow">Hola, soy</p>
+            <h1>Tu nombre aquí</h1>
+            <p class="heroDescription">
+              Desarrollo soluciones web modernas y funcionales. Aquí puedes
+              escribir una breve presentación sobre tu perfil, tus habilidades
+              y lo que te gustaría construir.
+            </p>
+
+            <div class="heroActions">
+              <a class="primaryButton" href="#proyectos">Ver proyectos</a>
+              <a class="secondaryButton" href="#contacto">Contactarme</a>
+            </div>
+          </div>
+
+          <!-- Reemplaza este bloque por una etiqueta img cuando tengas tu foto. -->
+          <div class="profilePhoto" role="img" aria-label="Espacio para tu foto">
+            <span>Tu foto aquí</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Estas secciones son temporales para que los enlaces tengan destino. -->
+      <section class="placeholderSection" id="sobre-mi">
+        <h2>Sobre mí</h2>
+        <p>Próximamente podrás agregar tu historia y habilidades.</p>
+      </section>
+
+      <section class="placeholderSection" id="proyectos">
+        <h2>Proyectos</h2>
+        <p>Próximamente podrás mostrar tus trabajos.</p>
+      </section>
+
+      <section class="placeholderSection" id="contacto">
+        <h2>Contacto</h2>
+        <p>Próximamente podrás agregar tus datos de contacto.</p>
+      </section>
+    </main>
+  </body>
+</html>
