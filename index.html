@@ -17,7 +17,7 @@
     <header class="siteHeader">
       <div class="headerContainer">
         <a class="brand" href="#inicio" aria-label="Ir al inicio">
-          &lt;MiPortfolio /&gt;
+          &lt;Guzman Gonzalo /&gt;
         </a>
 
         <!-- Este botón solo se muestra en pantallas pequeñas. -->
@@ -37,6 +37,7 @@
         <nav class="navigation" id="navigationMenu" aria-label="Navegación principal">
           <a href="#inicio">Inicio</a>
           <a href="#sobre-mi">Sobre mí</a>
+          <a href="#conocimientos">Conocimientos</a>
           <a href="#proyectos">Proyectos</a>
           <a href="#contacto">Contacto</a>
         </nav>
@@ -47,42 +48,75 @@
     <main>
       <section class="hero" id="inicio">
         <div class="heroContainer">
-          <div class="heroContent">
-            <p class="eyebrow">Hola, soy</p>
-            <h1>Tu nombre aquí</h1>
-            <p class="heroDescription">
-              Desarrollo soluciones web modernas y funcionales. Aquí puedes
-              escribir una breve presentación sobre tu perfil, tus habilidades
-              y lo que te gustaría construir.
-            </p>
+          <!-- Este contenedor mantiene la foto al lado del nombre y el rol. -->
+          <div class="heroIdentity">
+            <!-- Reemplaza este bloque por una etiqueta img cuando tengas tu foto. -->
+            <img
+              class="profilePhoto"
+              src="mi-foto.jpg"
+              alt="Foto de Gonzalo"
+            />
 
-            <div class="heroActions">
-              <a class="primaryButton" href="#proyectos">Ver proyectos</a>
-              <a class="secondaryButton" href="#contacto">Contactarme</a>
+            <div class="profileIdentity">
+              <h1>Guzman Gonzalo</h1>
+              <p class="profileRole">Desarrollador Fullstack</p>
             </div>
           </div>
 
-          <!-- Reemplaza este bloque por una etiqueta img cuando tengas tu foto. -->
-          <div class="profilePhoto" role="img" aria-label="Espacio para tu foto">
-            <span>Tu foto aquí</span>
+          <!-- Separar los textos permite que cada dato ocupe su propio renglón. -->
+          <div class="heroDescription">
+            <p>
+              Formación: Desarrollo de Software con IA y Automatización |
+              Fundación Pescar.
+            </p>
+            <p>Foco: FullStack, Automatizaciones y agentes de IA.</p>
+          </div>
+
+          <div class="heroActions">
+            <a class="primaryButton" href="#proyectos">Ver proyectos</a>
+            <a class="secondaryButton" href="#contacto">Contacto</a>
           </div>
         </div>
       </section>
 
-      <!-- Estas secciones son temporales para que los enlaces tengan destino. -->
-      <section class="placeholderSection" id="sobre-mi">
-        <h2>Sobre mí</h2>
-        <p>Próximamente podrás agregar tu historia y habilidades.</p>
+      <!-- La superficie blanca distingue esta sección del fondo principal. -->
+      <section class="contentSection sectionSurface" id="sobre-mi">
+        <div class="sectionContainer">
+          <h2>Sobre mí</h2>
+          <p>Próximamente podrás agregar tu historia y habilidades.</p>
+        </div>
       </section>
 
-      <section class="placeholderSection" id="proyectos">
-        <h2>Proyectos</h2>
-        <p>Próximamente podrás mostrar tus trabajos.</p>
+      <!-- Esta sección usa el fondo principal para alternar colores con la anterior. -->
+      <section class="contentSection sectionBackground" id="conocimientos">
+        <div class="sectionContainer">
+          <h2>Conocimientos</h2>
+          <p>
+            Aquí podrás mostrar las herramientas y tecnologías que conoces.
+          </p>
+          <div class="knowledgeList" aria-label="Herramientas y tecnologías">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Git</span>
+          </div>
+        </div>
       </section>
 
-      <section class="placeholderSection" id="contacto">
-        <h2>Contacto</h2>
-        <p>Próximamente podrás agregar tus datos de contacto.</p>
+      <!-- Alternar la superficie vuelve el recorrido visual más fácil de seguir. -->
+      <section class="contentSection sectionSurface" id="proyectos">
+        <div class="sectionContainer">
+          <h2>Proyectos</h2>
+          <p>Próximamente podrás mostrar tus trabajos.</p>
+        </div>
+      </section>
+
+      <!-- El fondo principal vuelve a aparecer para mantener la alternancia. -->
+      <section class="contentSection sectionBackground" id="contacto">
+        <div class="sectionContainer">
+          <h2>Contacto</h2>
+          <p>Próximamente podrás agregar tus datos de contacto.</p>
+        </div>
       </section>
     </main>
   </body>
